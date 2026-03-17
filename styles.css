@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+}
+main {
+  margin: 1rem auto;
+  width: 30%;
+}
+main input {
+  width: 100%;
+  padding: 10px 0;
+  margin: 10px 0;
+}
+.checkbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.formiko {
+  padding: 20px;
+  box-shadow: 0px 0px 10px 5px rgb(102, 100, 100);
+}
+.ss {
+  margin: auto;
+  width: 40%;
+  box-shadow: 0px 0px 10px 5px rgb(102, 100, 100);
+  padding: 20px;
+}
+.box {
+  display: flex;
+  align-items: center;
+}
+button {
+  padding: 10px;
+  font-size: 1.5rem;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  margin: 10px 0;
+  width: 100%;
+  background-color: rgb(80, 47, 146);
+  color: white;
+}
+.ruliko {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+#rules {
+  width: 5%;
+}
+.xx {
+  width: 50%;
+}
+h1 {
+  font-size: 2rem;
+  margin: 10px 0px;
+  color: brown;
+}
+span {
+  font-size: 2rem;
+  padding-left: 10px;
+  color: rgb(80, 47, 146);
+}
